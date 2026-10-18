@@ -1,0 +1,70 @@
+**Escossio Engineering Wiki**
+
+- [[Home]]
+- [[Matriz de capacidades|Matriz-de-capacidades]]
+
+**01. [[Andy|Andy]]**
+  - [[Visão geral|Andy-Visão-geral]]
+  - [[Identidade e personalidade|Andy-Identidade-e-personalidade]]
+  - [[First Contact|Andy-First-Contact]]
+  - [[Memória cognitiva|Andy-Memória-cognitiva]]
+  - [[Bootstrap WhatsApp|Andy-Bootstrap-WhatsApp]]
+  - [[Context Compiler|Andy-Context-Compiler]]
+  - [[Voz TTS STT|Andy-Voz-TTS-STT]]
+  - [[Experiência Android|Andy-Experiência-Android]]
+
+**02. [[Attention Router|Attention-Router]]**
+  - [[Arquitetura geral|Attention-Router-Arquitetura-geral]]
+  - [[Catálogo de motores|Attention-Router-Catálogo-de-motores]]
+  - [[Fluxos e pipelines|Attention-Router-Fluxos-e-pipelines]]
+  - [[Identidade e autoridade|Attention-Router-Identidade-e-autoridade]]
+  - [[Policy e autonomia|Attention-Router-Policy-e-autonomia]]
+  - [[ExecutionIntent e Outbox|Attention-Router-ExecutionIntent-e-Outbox]]
+  - [[Integrações|Attention-Router-Integrações]]
+  - [[Contratos e APIs|Attention-Router-Contratos-e-APIs]]
+
+**03. [[MAESTRO|MAESTRO]]**
+  - [[Visão geral|MAESTRO-Visão-geral]]
+  - [[Orquestração|MAESTRO-Orquestração]]
+  - [[Agentes e workers|MAESTRO-Agentes-e-workers]]
+  - [[Governança|MAESTRO-Governança]]
+  - [[Delegação e autorização|MAESTRO-Delegação-e-autorização]]
+  - [[Observabilidade|MAESTRO-Observabilidade]]
+
+**04. [[Infraestrutura|Infraestrutura]]**
+  - [[Arquitetura lógica|Infraestrutura-Arquitetura-lógica]]
+  - [[Containers e ambientes|Infraestrutura-Containers-e-ambientes]]
+  - [[CI distribuído|Infraestrutura-CI-distribuído]]
+  - [[PostgreSQL|Infraestrutura-PostgreSQL]]
+  - [[Redes e comunicação|Infraestrutura-Redes-e-comunicação]]
+  - [[OpenTelemetry|Infraestrutura-OpenTelemetry]]
+  - [[Monitoramento ROC|Infraestrutura-Monitoramento-ROC]]
+
+**05. [[Segurança|Segurança]]**
+  - [[Modelo de confiança|Segurança-Modelo-de-confiança]]
+  - [[Isolamento de tenants|Segurança-Isolamento-de-tenants]]
+  - [[Identidade e consentimento|Segurança-Identidade-e-consentimento]]
+  - [[Guardrails|Segurança-Guardrails]]
+  - [[Auditoria|Segurança-Auditoria]]
+  - [[Políticas de divulgação|Segurança-Políticas-de-divulgação]]
+
+**06. [[Engenharia|Engenharia]]**
+  - [[ADRs|Engenharia-ADRs]]
+  - [[Auditorias técnicas|Engenharia-Auditorias-técnicas]]
+  - [[Séries de implementação|Engenharia-Séries-de-implementação]]
+  - [[Matrizes de testes|Engenharia-Matrizes-de-testes]]
+  - [[Evidências e certificações|Engenharia-Evidências-e-certificações]]
+  - [[Histórico de evolução|Engenharia-Histórico-de-evolução]]
+  - [[Roadmap|Engenharia-Roadmap]]
+
+**07. [[Laboratório|Laboratório]]**
+  - [[Experimentos|Laboratório-Experimentos]]
+  - [[Protótipos|Laboratório-Protótipos]]
+  - [[Simulações|Laboratório-Simulações]]
+  - [[Mesa de Debate|Laboratório-Mesa-de-Debate]]
+  - [[Resultados verificáveis|Laboratório-Resultados-verificáveis]]
+
+**Referências**
+- [Código](https://github.com/escossio/attention-router)
+- [Documentação](https://github.com/escossio/attention-router/tree/main/docs)
+- [ADRs](https://github.com/escossio/attention-router/tree/main/docs/adr)
