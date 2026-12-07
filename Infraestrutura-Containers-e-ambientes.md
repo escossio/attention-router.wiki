@@ -12,3 +12,7 @@ Esta página organiza referências e não certifica, por si só, implantação o
 ## Evolução
 
 Decisões, contratos e evidências verificáveis serão incorporados após revisão.
+
+## Visão geral de ambientes publicada
+
+Consulte [[Arquitetura lógica e ambientes de execução|Infraestrutura-Arquitetura-lógica]] ([Português](https://escossio.github.io/attention-router/pt-br/execution-environments/) · [English](https://escossio.github.io/attention-router/execution-environments/)) para os contratos e evidências de separação já consolidados. A documentação detalhada de containerização e isolamento dos componentes permanece pendente; nenhum cutover ou certificação integral é inferido deste índice.

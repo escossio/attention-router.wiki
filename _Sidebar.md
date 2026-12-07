@@ -33,6 +33,7 @@
 
 **04. [[Infraestrutura|Infraestrutura]]**
   - [[Arquitetura lógica|Infraestrutura-Arquitetura-lógica]]
+    - [Página pública PT-BR](https://escossio.github.io/attention-router/pt-br/execution-environments/) · [EN](https://escossio.github.io/attention-router/execution-environments/)
   - [[Containers e ambientes|Infraestrutura-Containers-e-ambientes]]
   - [[CI distribuído|Infraestrutura-CI-distribuído]]
   - [[PostgreSQL|Infraestrutura-PostgreSQL]]

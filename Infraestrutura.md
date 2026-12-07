@@ -19,3 +19,7 @@
 ## Seção publicada: redes e comunicação
 
 [[Redes e comunicação|Infraestrutura-Redes-e-comunicação]] contém a projeção rastreável do artigo aprovado. Versões públicas: [Português](https://escossio.github.io/attention-router/pt-br/network/) · [English](https://escossio.github.io/attention-router/network/) · [Sitemap](https://escossio.github.io/attention-router/sitemap.xml). Os demais domínios conservam seus próprios estados de maturidade.
+
+## Seção publicada: arquitetura lógica e ambientes de execução
+
+[[Arquitetura lógica e ambientes de execução|Infraestrutura-Arquitetura-lógica]] contém a projeção do segundo artigo aprovado. Versões públicas: [Português](https://escossio.github.io/attention-router/pt-br/execution-environments/) · [English](https://escossio.github.io/attention-router/execution-environments/). O levantamento físico e de capacidade computacional permanece pendente; a publicação não certifica segregação completa de ambientes produtivos.

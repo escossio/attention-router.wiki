@@ -21,9 +21,14 @@ Este espaço apresenta arquitetura, contratos, decisões de engenharia e evidên
 
 ## Base técnica pública indexável
 
-Primeiro domínio publicado: [[Redes e comunicação|Infraestrutura-Redes-e-comunicação]]. [Português](https://escossio.github.io/attention-router/pt-br/network/) · [English](https://escossio.github.io/attention-router/network/) · [Sitemap](https://escossio.github.io/attention-router/sitemap.xml).
+Domínios publicados:
 
-A metodologia de [evidências e reprodução independente](https://github.com/escossio/attention-router/blob/4188c5a0c414356457b8e1454ca2f2e2df22b92b/docs/public/knowledge/README.md) distingue contrato, teste executável, demonstração e validação operacional. A publicação técnica não equivale a certificação independente.
+- 01. [[Redes e comunicação|Infraestrutura-Redes-e-comunicação]]: [Português](https://escossio.github.io/attention-router/pt-br/network/) · [English](https://escossio.github.io/attention-router/network/).
+- 02. [[Arquitetura lógica e ambientes de execução|Infraestrutura-Arquitetura-lógica]]: [Português](https://escossio.github.io/attention-router/pt-br/execution-environments/) · [English](https://escossio.github.io/attention-router/execution-environments/).
+
+[Sitemap](https://escossio.github.io/attention-router/sitemap.xml).
+
+A metodologia de [evidências e reprodução independente](https://github.com/escossio/attention-router/blob/25796b19add8775cbf58305cc4e7ef004c55d34d/docs/public/knowledge/README.md) distingue contrato, teste executável, demonstração e validação operacional. A publicação técnica não equivale a certificação independente.
 
 > **Escopo público:** não publicar dados de interlocutores, credenciais, topologias privadas, arquivos de auditoria operacional brutos ou resultados sem validação. Documentos em desenvolvimento devem ser identificados como tal.
 
