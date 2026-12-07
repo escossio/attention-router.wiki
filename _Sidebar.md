@@ -37,6 +37,7 @@
   - [[CI distribuído|Infraestrutura-CI-distribuído]]
   - [[PostgreSQL|Infraestrutura-PostgreSQL]]
   - [[Redes e comunicação|Infraestrutura-Redes-e-comunicação]]
+    - [Página pública PT-BR](https://escossio.github.io/attention-router/pt-br/network/) · [EN](https://escossio.github.io/attention-router/network/)
   - [[OpenTelemetry|Infraestrutura-OpenTelemetry]]
   - [[Monitoramento ROC|Infraestrutura-Monitoramento-ROC]]
 

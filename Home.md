@@ -19,6 +19,12 @@ Este espaço apresenta arquitetura, contratos, decisões de engenharia e evidên
 - [Decisões arquiteturais (ADRs)](https://github.com/escossio/attention-router/tree/main/docs/adr)
 - [Estado documental do projeto](https://github.com/escossio/attention-router/blob/main/STATUS.md)
 
+## Base técnica pública indexável
+
+Primeiro domínio publicado: [[Redes e comunicação|Infraestrutura-Redes-e-comunicação]]. [Português](https://escossio.github.io/attention-router/pt-br/network/) · [English](https://escossio.github.io/attention-router/network/) · [Sitemap](https://escossio.github.io/attention-router/sitemap.xml).
+
+A metodologia de [evidências e reprodução independente](https://github.com/escossio/attention-router/blob/4188c5a0c414356457b8e1454ca2f2e2df22b92b/docs/public/knowledge/README.md) distingue contrato, teste executável, demonstração e validação operacional. A publicação técnica não equivale a certificação independente.
+
 > **Escopo público:** não publicar dados de interlocutores, credenciais, topologias privadas, arquivos de auditoria operacional brutos ou resultados sem validação. Documentos em desenvolvimento devem ser identificados como tal.
 
 ## Áreas da Wiki
