@@ -23,3 +23,7 @@
 ## Seção publicada: arquitetura lógica e ambientes de execução
 
 [[Arquitetura lógica e ambientes de execução|Infraestrutura-Arquitetura-lógica]] contém a projeção do segundo artigo aprovado. Versões públicas: [Português](https://escossio.github.io/attention-router/pt-br/execution-environments/) · [English](https://escossio.github.io/attention-router/execution-environments/). O levantamento físico e de capacidade computacional permanece pendente; a publicação não certifica segregação completa de ambientes produtivos.
+
+## Seção publicada: containerização e isolamento de componentes
+
+[[Containerização e isolamento de componentes|Infraestrutura-Containers-e-ambientes]] contém a projeção do terceiro artigo aprovado. Versões públicas: [Português](https://escossio.github.io/attention-router/pt-br/container-isolation/) · [English](https://escossio.github.io/attention-router/container-isolation/). Os contratos selecionados e os ensaios datados não comprovam isolamento integral da infraestrutura produtiva. O [gate global de containerização #320](https://github.com/escossio/attention-router/issues/320) permanece distinto da publicação editorial.
