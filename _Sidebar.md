@@ -38,7 +38,8 @@
   - [[Containerização e isolamento de componentes|Infraestrutura-Containers-e-ambientes]]
     - [Página pública PT-BR](https://escossio.github.io/attention-router/pt-br/container-isolation/) · [EN](https://escossio.github.io/attention-router/container-isolation/)
   - [[CI distribuído|Infraestrutura-CI-distribuído]]
-  - [[PostgreSQL|Infraestrutura-PostgreSQL]]
+  - [[Persistência e gestão de estado|Infraestrutura-PostgreSQL]]
+    - [Página pública PT-BR](https://escossio.github.io/attention-router/pt-br/persistence-state/) · [EN](https://escossio.github.io/attention-router/persistence-state/)
   - [[Redes e comunicação|Infraestrutura-Redes-e-comunicação]]
     - [Página pública PT-BR](https://escossio.github.io/attention-router/pt-br/network/) · [EN](https://escossio.github.io/attention-router/network/)
   - [[OpenTelemetry|Infraestrutura-OpenTelemetry]]

@@ -27,10 +27,11 @@ Domínios publicados:
 - 02. [[Arquitetura lógica e ambientes de execução|Infraestrutura-Arquitetura-lógica]]: [Português](https://escossio.github.io/attention-router/pt-br/execution-environments/) · [English](https://escossio.github.io/attention-router/execution-environments/).
 - 03. [[Containerização e isolamento de componentes|Infraestrutura-Containers-e-ambientes]]: [Português](https://escossio.github.io/attention-router/pt-br/container-isolation/) · [English](https://escossio.github.io/attention-router/container-isolation/).
 - 04. [[Comunicação entre motores e contratos|Attention-Router-Contratos-e-APIs]]: [Português](https://escossio.github.io/attention-router/pt-br/engine-communication/) · [English](https://escossio.github.io/attention-router/engine-communication/).
+- 05. [[Persistência e gestão de estado|Infraestrutura-PostgreSQL]]: [Português](https://escossio.github.io/attention-router/pt-br/persistence-state/) · [English](https://escossio.github.io/attention-router/persistence-state/).
 
 [Sitemap](https://escossio.github.io/attention-router/sitemap.xml).
 
-A metodologia de [evidências e reprodução independente](https://github.com/escossio/attention-router/blob/c9c02e7683e6da0e94926cc319b9afc028d3eb0b/docs/public/knowledge/README.md) distingue contrato, teste executável, demonstração e validação operacional. A publicação técnica não equivale a certificação independente.
+A metodologia de [evidências e reprodução independente](https://github.com/escossio/attention-router/blob/0bfd54cdaaa2ed2db90175ec8ec2c3c54ad98028/docs/public/knowledge/README.md) distingue contrato, teste executável, demonstração e validação operacional. A publicação técnica não equivale a certificação independente.
 
 > **Escopo público:** não publicar dados de interlocutores, credenciais, topologias privadas, arquivos de auditoria operacional brutos ou resultados sem validação. Documentos em desenvolvimento devem ser identificados como tal.
 
