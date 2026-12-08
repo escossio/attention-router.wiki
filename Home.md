@@ -12,6 +12,7 @@ Esta Wiki organiza explicações e caminhos para as fontes. Os capítulos técni
 | --- | --- |
 | O que são Andy e Attention Router? | [Visão geral da Andy](https://github.com/escossio/attention-router/wiki/Andy-Vis%C3%A3o-geral) · [Responsabilidades da arquitetura](https://escossio.github.io/attention-router/pt-br/execution-environments/#logical-responsibilities) |
 | Quem pode autorizar uma ação? | [Fronteiras de autoridade](https://escossio.github.io/attention-router/pt-br/governance-authority/#authority-boundaries) · [Aprovação por efeito](https://escossio.github.io/attention-router/pt-br/governance-authority/#execution-approval) |
+| Quais fronteiras protegem identidades e informações? | [Modelo de confiança](https://github.com/escossio/attention-router/wiki/Seguran%C3%A7a-Modelo-de-confian%C3%A7a) · [Isolamento de tenants](https://github.com/escossio/attention-router/wiki/Seguran%C3%A7a-Isolamento-de-tenants) · [Políticas de divulgação](https://github.com/escossio/attention-router/wiki/Seguran%C3%A7a-Pol%C3%ADticas-de-divulga%C3%A7%C3%A3o) |
 | O que persiste além da conversa? | [Modelos de contexto](https://escossio.github.io/attention-router/pt-br/contextual-intelligence/#context-models) · [Revalidação da evidência](https://escossio.github.io/attention-router/pt-br/contextual-intelligence/#revocation-and-delivery) |
 | Como os componentes trocam dados? | [Fronteiras de comunicação](https://escossio.github.io/attention-router/pt-br/engine-communication/#communication-boundaries) |
 | Como estado e recuperação são tratados? | [Recuperação e custódia](https://escossio.github.io/attention-router/pt-br/persistence-state/#recovery-and-custody) |
@@ -25,6 +26,7 @@ Os roteiros abaixo relacionam responsabilidades, contratos e testes nas revisõe
 1. **Compreender a arquitetura:** [[Arquitetura geral|Attention-Router-Arquitetura-geral]] · [[Catálogo por responsabilidades|Attention-Router-Catálogo-de-motores]] · [[Fluxos e pipelines|Attention-Router-Fluxos-e-pipelines]].
 2. **Acompanhar uma operação:** [[ExecutionIntent, Outbox e evidência de entrega|Attention-Router-ExecutionIntent-e-Outbox]].
 3. **Conferir as provas:** [[CI distribuído|Infraestrutura-CI-distribuído]] · [[Matrizes de testes e seus limites|Engenharia-Matrizes-de-testes]].
+4. **Verificar fronteiras de segurança:** [[Modelo de confiança|Segurança-Modelo-de-confiança]] · [[Isolamento de tenants|Segurança-Isolamento-de-tenants]] · [[Políticas de divulgação|Segurança-Políticas-de-divulgação]].
 
 ## Base técnica revisada
 
