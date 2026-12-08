@@ -18,6 +18,14 @@ Esta Wiki organiza explicações e caminhos para as fontes. Os capítulos técni
 | Que evidência sustenta uma afirmação? | [Fontes de observação](https://escossio.github.io/attention-router/pt-br/observability-traceability/#evidence-sources) · [Contratos reproduzíveis](https://escossio.github.io/attention-router/pt-br/observability-traceability/#reproducible-contracts) |
 | O que foi testado e quais limites permanecem? | [Evidências datadas de contexto](https://escossio.github.io/attention-router/pt-br/contextual-intelligence/#dated-evidence) · [Gates abertos](https://escossio.github.io/attention-router/pt-br/contextual-intelligence/#evidence-and-open-gates) · [Limites de autoridade](https://escossio.github.io/attention-router/pt-br/governance-authority/#limits) |
 
+## Como passar da arquitetura às evidências?
+
+Os roteiros abaixo relacionam responsabilidades, contratos e testes nas revisões citadas. Eles oferecem caminhos de estudo e consulta para aprofundar as perguntas da seção anterior.
+
+1. **Compreender a arquitetura:** [[Arquitetura geral|Attention-Router-Arquitetura-geral]] · [[Catálogo por responsabilidades|Attention-Router-Catálogo-de-motores]] · [[Fluxos e pipelines|Attention-Router-Fluxos-e-pipelines]].
+2. **Acompanhar uma operação:** [[ExecutionIntent, Outbox e evidência de entrega|Attention-Router-ExecutionIntent-e-Outbox]].
+3. **Conferir as provas:** [[CI distribuído|Infraestrutura-CI-distribuído]] · [[Matrizes de testes e seus limites|Engenharia-Matrizes-de-testes]].
+
 ## Base técnica revisada
 
 Cada domínio tem uma projeção em português nesta Wiki e um par de artigos públicos. Alterações técnicas são feitas na fonte editorial do repositório e passam por revisão antes de atualizar as projeções.
