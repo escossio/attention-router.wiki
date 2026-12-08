@@ -1,10 +1,13 @@
-**Escossio Engineering Wiki**
+**Andy / Attention Router — Engineering Wiki**
 
 - [[Home]]
-- [[Matriz de capacidades|Matriz-de-capacidades]]
+- [[Matriz de capacidades — 18/10/2026|Matriz-de-capacidades]]
 
 **01. [[Andy|Andy]]**
+
   - [[Visão geral|Andy-Visão-geral]]
+  - [[Inteligência contextual|Contexto-Inteligência-e-memória]]
+    - [Página pública PT-BR](https://escossio.github.io/attention-router/pt-br/contextual-intelligence/) · [EN](https://escossio.github.io/attention-router/contextual-intelligence/)
   - [[Identidade e personalidade|Andy-Identidade-e-personalidade]]
   - [[First Contact|Andy-First-Contact]]
   - [[Memória cognitiva|Andy-Memória-cognitiva]]
@@ -14,9 +17,12 @@
   - [[Experiência Android|Andy-Experiência-Android]]
 
 **02. [[Attention Router|Attention-Router]]**
+
   - [[Arquitetura geral|Attention-Router-Arquitetura-geral]]
   - [[Catálogo de motores|Attention-Router-Catálogo-de-motores]]
   - [[Fluxos e pipelines|Attention-Router-Fluxos-e-pipelines]]
+  - [[Governança e autoridade|Governança-Autoridade-e-controle]]
+    - [Página pública PT-BR](https://escossio.github.io/attention-router/pt-br/governance-authority/) · [EN](https://escossio.github.io/attention-router/governance-authority/)
   - [[Identidade e autoridade|Attention-Router-Identidade-e-autoridade]]
   - [[Policy e autonomia|Attention-Router-Policy-e-autonomia]]
   - [[ExecutionIntent e Outbox|Attention-Router-ExecutionIntent-e-Outbox]]
@@ -25,6 +31,7 @@
     - [Página pública PT-BR](https://escossio.github.io/attention-router/pt-br/engine-communication/) · [EN](https://escossio.github.io/attention-router/engine-communication/)
 
 **03. [[MAESTRO|MAESTRO]]**
+
   - [[Visão geral|MAESTRO-Visão-geral]]
   - [[Orquestração|MAESTRO-Orquestração]]
   - [[Agentes e workers|MAESTRO-Agentes-e-workers]]
@@ -33,6 +40,7 @@
   - [[Observabilidade|MAESTRO-Observabilidade]]
 
 **04. [[Infraestrutura|Infraestrutura]]**
+
   - [[Arquitetura lógica|Infraestrutura-Arquitetura-lógica]]
     - [Página pública PT-BR](https://escossio.github.io/attention-router/pt-br/execution-environments/) · [EN](https://escossio.github.io/attention-router/execution-environments/)
   - [[Containerização e isolamento de componentes|Infraestrutura-Containers-e-ambientes]]
@@ -42,10 +50,12 @@
     - [Página pública PT-BR](https://escossio.github.io/attention-router/pt-br/persistence-state/) · [EN](https://escossio.github.io/attention-router/persistence-state/)
   - [[Redes e comunicação|Infraestrutura-Redes-e-comunicação]]
     - [Página pública PT-BR](https://escossio.github.io/attention-router/pt-br/network/) · [EN](https://escossio.github.io/attention-router/network/)
-  - [[OpenTelemetry|Infraestrutura-OpenTelemetry]]
+  - [[Observabilidade e rastreabilidade|Infraestrutura-OpenTelemetry]]
+    - [Página pública PT-BR](https://escossio.github.io/attention-router/pt-br/observability-traceability/) · [EN](https://escossio.github.io/attention-router/observability-traceability/)
   - [[Monitoramento ROC|Infraestrutura-Monitoramento-ROC]]
 
 **05. [[Segurança|Segurança]]**
+
   - [[Modelo de confiança|Segurança-Modelo-de-confiança]]
   - [[Isolamento de tenants|Segurança-Isolamento-de-tenants]]
   - [[Identidade e consentimento|Segurança-Identidade-e-consentimento]]
@@ -54,6 +64,7 @@
   - [[Políticas de divulgação|Segurança-Políticas-de-divulgação]]
 
 **06. [[Engenharia|Engenharia]]**
+
   - [[ADRs|Engenharia-ADRs]]
   - [[Auditorias técnicas|Engenharia-Auditorias-técnicas]]
   - [[Séries de implementação|Engenharia-Séries-de-implementação]]
@@ -63,6 +74,7 @@
   - [[Roadmap|Engenharia-Roadmap]]
 
 **07. [[Laboratório|Laboratório]]**
+
   - [[Experimentos|Laboratório-Experimentos]]
   - [[Protótipos|Laboratório-Protótipos]]
   - [[Simulações|Laboratório-Simulações]]
@@ -70,6 +82,7 @@
   - [[Resultados verificáveis|Laboratório-Resultados-verificáveis]]
 
 **Referências**
+
 - [Código](https://github.com/escossio/attention-router)
 - [Documentação](https://github.com/escossio/attention-router/tree/main/docs)
 - [ADRs](https://github.com/escossio/attention-router/tree/main/docs/adr)

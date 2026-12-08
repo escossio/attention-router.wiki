@@ -9,7 +9,7 @@
 - [[CI distribuído|Infraestrutura-CI-distribuído]]
 - [[Persistência e gestão de estado|Infraestrutura-PostgreSQL]]
 - [[Redes e comunicação|Infraestrutura-Redes-e-comunicação]]
-- [[OpenTelemetry|Infraestrutura-OpenTelemetry]]
+- [[Observabilidade e rastreabilidade|Infraestrutura-OpenTelemetry]]
 - [[Monitoramento ROC|Infraestrutura-Monitoramento-ROC]]
 
 ## Fontes canônicas
@@ -30,4 +30,8 @@
 
 ## Seção publicada: persistência e gestão de estado
 
-[[Persistência e gestão de estado|Infraestrutura-PostgreSQL]] contém a projeção do quinto artigo aprovado. Versões públicas: [Português](https://escossio.github.io/attention-router/pt-br/persistence-state/) · [English](https://escossio.github.io/attention-router/persistence-state/). A evidência de persistência não equivale a recuperação operacional completa; o gate integrado permanece NO_GO.
+[[Persistência e gestão de estado|Infraestrutura-PostgreSQL]] contém a projeção do quinto artigo aprovado. Versões públicas: [Português](https://escossio.github.io/attention-router/pt-br/persistence-state/) · [English](https://escossio.github.io/attention-router/persistence-state/). A evidência de persistência não equivale a recuperação operacional completa; o registro integrado de 30/11/2026 citado no artigo registrou NO_GO.
+
+## Seção publicada: observabilidade e rastreabilidade
+
+[[Observabilidade e rastreabilidade|Infraestrutura-OpenTelemetry]] contém a projeção do sexto artigo aprovado, preservando o endereço histórico da página OpenTelemetry. Versões públicas: [Português](https://escossio.github.io/attention-router/pt-br/observability-traceability/) · [English](https://escossio.github.io/attention-router/observability-traceability/). O capítulo distingue observações de infraestrutura, traces, registros de aplicação e comprovação de efeitos. Seus registros datados não constituem inventário da instalação atual.

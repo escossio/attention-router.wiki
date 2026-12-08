@@ -1,6 +1,8 @@
-# Matriz de capacidades — Escossio Engineering
+# Matriz de capacidades — snapshot de 18/10/2026
 
-> **Estado documental:** consolidação inicial em 18/10/2026. Este índice distingue implementação de validação. Não é uma declaração de prontidão produtiva.
+> **Registro histórico de 18/10/2026.** As linhas abaixo preservam o estado documental daquela consolidação. Não descrevem o estado atual do código ou da instalação e não constituem declaração de prontidão produtiva.
+
+Para a síntese técnica revisada, consulte [[Inteligência contextual|Contexto-Inteligência-e-memória]], [[Governança e autoridade|Governança-Autoridade-e-controle]] e [[Observabilidade e rastreabilidade|Infraestrutura-OpenTelemetry]]. Esses capítulos identificam revisões, testes e limites de cada evidência. Os [registros de estado do projeto](https://github.com/escossio/attention-router/blob/main/STATUS.md) também devem ser lidos por data e escopo.
 
 | Capacidade | Situação documentada | Limite da evidência | Fonte pública |
 | --- | --- | --- | --- |
@@ -21,7 +23,7 @@
 3. Mudanças de versão, flags e contratos exigem nova verificação antes de promover uma capacidade a comprovada.
 4. A documentação não concede autorização, consentimento ou privilégios de execução.
 
-## Evolução da série
+## Evolução registrada em 18/10/2026
 
 - First Contact V1: implementação candidata isolada, certificação pré-produção em andamento na data da consolidação.
 - Arquitetura cognitiva: auditorias de bootstrap, memória, proveniência e SDK concluídas documentalmente; implementação corretiva não iniciada nesta frente.

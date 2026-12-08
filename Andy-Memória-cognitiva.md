@@ -1,16 +1,20 @@
 # Memória cognitiva
 
 **Área:** [[Andy|Andy]]
-**Estado:** índice documental inicial; conteúdo técnico detalhado pendente de consolidação e validação.
+**Escopo:** índice de consulta; o capítulo revisado concentra explicações, evidências e limites.
 
-Esta página organiza referências e não certifica, por si só, implantação ou funcionamento de capacidades.
+Consulte [[Inteligência contextual|Contexto-Inteligência-e-memória]] para a distinção entre histórico recente, arquivo de conversas, claims, fatos e hipóteses. A seleção de contexto, sua validade e a autorização de divulgação são fronteiras tratadas separadamente no artigo.
 
-## Referências iniciais
+## Acesso direto
 
-- [Contrato/documento](https://github.com/escossio/attention-router/blob/main/docs/architecture/andy-cognitive-architecture-vision.md)
-- [Contrato/documento](https://github.com/escossio/attention-router/blob/main/docs/architecture/personal-context-v2b-semantic-bootstrap.md)
-- [Contrato/documento](https://github.com/escossio/attention-router/blob/main/docs/guides/voice.md)
+- [O que persiste além de uma conversa?](https://escossio.github.io/attention-router/pt-br/contextual-intelligence/#context-models)
+- [Identidade e proveniência](https://escossio.github.io/attention-router/pt-br/contextual-intelligence/#identity-and-evidence)
+- [Tempo e hipóteses revisáveis](https://escossio.github.io/attention-router/pt-br/contextual-intelligence/#temporal-hypotheses)
+- [Mudança de evidência durante a consulta](https://escossio.github.io/attention-router/pt-br/contextual-intelligence/#revocation-and-delivery)
+- [Limites e gates abertos](https://escossio.github.io/attention-router/pt-br/contextual-intelligence/#evidence-and-open-gates)
 
-## Evolução
+## Referências complementares
 
-Decisões, contratos e evidências verificáveis serão incorporados após revisão.
+- [Visão da arquitetura cognitiva](https://github.com/escossio/attention-router/blob/e42c2ce33d06eb1569c804351e704088bd65f1b1/docs/architecture/andy-cognitive-architecture-vision.md)
+- [Contrato do bootstrap semântico](https://github.com/escossio/attention-router/blob/e42c2ce33d06eb1569c804351e704088bd65f1b1/docs/architecture/personal-context-v2b-semantic-bootstrap.md)
+- [Histórico recente versus memória persistente](https://github.com/escossio/attention-router/blob/e42c2ce33d06eb1569c804351e704088bd65f1b1/docs/adr/0014-recent-history-vs-persistent-memory.md)
