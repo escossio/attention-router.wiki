@@ -17,3 +17,7 @@
 
 - [Documento oficial](https://github.com/escossio/attention-router/blob/main/docs/architecture.md)
 - [Documentação oficial](https://github.com/escossio/attention-router/tree/main/docs/adr)
+
+## Seção publicada: comunicação entre motores e contratos
+
+[[Comunicação entre motores e contratos|Attention-Router-Contratos-e-APIs]] contém a projeção do quarto artigo aprovado. Versões públicas: [Português](https://escossio.github.io/attention-router/pt-br/engine-communication/) · [English](https://escossio.github.io/attention-router/engine-communication/). A comunicação por contrato, a movimentação de dados e a autoridade para produzir efeitos são fronteiras distintas. A validação offline não comprova comunicação integral em produção.

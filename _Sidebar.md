@@ -21,7 +21,8 @@
   - [[Policy e autonomia|Attention-Router-Policy-e-autonomia]]
   - [[ExecutionIntent e Outbox|Attention-Router-ExecutionIntent-e-Outbox]]
   - [[Integrações|Attention-Router-Integrações]]
-  - [[Contratos e APIs|Attention-Router-Contratos-e-APIs]]
+  - [[Comunicação entre motores e contratos|Attention-Router-Contratos-e-APIs]]
+    - [Página pública PT-BR](https://escossio.github.io/attention-router/pt-br/engine-communication/) · [EN](https://escossio.github.io/attention-router/engine-communication/)
 
 **03. [[MAESTRO|MAESTRO]]**
   - [[Visão geral|MAESTRO-Visão-geral]]
